@@ -14,17 +14,17 @@
   <meta property="og:url" content="https://knuair.github.io/GradOrient_site/">
   <meta property="og:title" content="Gradient-Guided Orientation Learning for Weakly Supervised Oriented Object Detection">
   <meta property="og:description" content="Official project page for GradOrient, a gradient-guided orientation learning method for weakly supervised oriented object detection.">
-  <meta property="og:image" content="https://knuair.github.io/GradOrient_site/teaser1_gradorient.jpg">
+  <meta property="og:image" content="https://knuair.github.io/GradOrient_site/assets/img/teaser1_gradorient.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
   <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
         rel="stylesheet">
 
-  <link rel="stylesheet" href="./static/css/bulma.min.css">
-  <link rel="stylesheet" href="./static/css/index.css?v=20261202">
-  <link rel="icon" type="image/svg+xml" sizes="any" href="./static/images/gradorient-favicon.svg">
+  <link rel="stylesheet" href="./assets/css/bulma.min.css">
+  <link rel="stylesheet" href="./assets/css/index.css?v=20261202">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="./assets/logo/gradorient-favicon.svg">
 
-  <script defer src="./static/js/index.js"></script>
+  <script defer src="./assets/js/index.js"></script>
 </head>
 <body>
 
@@ -90,7 +90,7 @@ Weakly supervised oriented object detection (WS-OOD) aims to reduce the annotati
   <div class="container is-widescreen">
     <h2 id="pipeline-title" class="title is-3 has-text-centered">Overview for GradOrient</h2>
     <div class="pipeline-figure">
-      <a class="figure-zoom" data-figure-zoom href="./figure2.png" aria-label="Enlarge: Overall pipeline of the proposed method"><img src="./figure2.png" width="2537" height="1418" alt="Overall pipeline of the proposed method" loading="lazy" decoding="async"></a>
+      <a class="figure-zoom" data-figure-zoom href="./assets/fig/figure2.png" aria-label="Enlarge: Overall pipeline of the proposed method"><img src="./assets/fig/figure2.png" width="2537" height="1418" alt="Overall pipeline of the proposed method" loading="lazy" decoding="async"></a>
     </div>
     <div class="content has-text-justified pipeline-description">
       <p>
@@ -117,7 +117,7 @@ Weakly supervised oriented object detection (WS-OOD) aims to reduce the annotati
       <div class="rbox-canvas-wrap">
         <svg id="rbox-demo" viewBox="0 0 460 380" role="img"
              aria-label="Interactive rotated-box comparison">
-          <image id="rbox-background" href="./airplane_GT_crop.jpg" x="0" y="0" width="460" height="380"
+          <image id="rbox-background" href="./assets/img/airplane_GT_crop.jpg" x="0" y="0" width="460" height="380"
                  preserveAspectRatio="none"/>
           <rect width="460" height="380" fill="#ffffff" fill-opacity="0.06"/>
           <polygon id="intersection-box" class="intersection-box" points=""/>
@@ -129,12 +129,12 @@ Weakly supervised oriented object detection (WS-OOD) aims to reduce the annotati
         <div class="rbox-case-picker" aria-label="Choose an object example">
           <button type="button" class="rbox-case is-active" data-rbox-case="airplane"
                   aria-label="Use airplane example" aria-pressed="true">
-            <img src="./airplane_GT_crop.jpg" width="460" height="380" alt="">
+            <img src="./assets/img/airplane_GT_crop.jpg" width="460" height="380" alt="">
             <span>Airplane</span>
           </button>
           <button type="button" class="rbox-case" data-rbox-case="harbor"
                   aria-label="Use harbor example" aria-pressed="false">
-            <img src="./harbor_GT.png" width="460" height="380" alt="">
+            <img src="./assets/img/harbor_GT.png" width="460" height="380" alt="">
             <span>Harbor</span>
           </button>
         </div>
@@ -205,7 +205,7 @@ Weakly supervised oriented object detection (WS-OOD) aims to reduce the annotati
     <div class="quantitative-grid">
       <figure>
         <div class="table-scroll" tabindex="0" role="region" aria-label="Table 1">
-          <a class="figure-zoom" data-figure-zoom href="./quan1.png?v=20261202" aria-label="Enlarge: Table 1. Per-category quantitative results on DIOR-R"><img src="./quan1.png?v=20261202" width="2520" height="690" alt="Table 1. Per-category quantitative results on DIOR-R" loading="lazy" decoding="async"></a>
+          <a class="figure-zoom" data-figure-zoom href="./assets/fig/quan1.png?v=20261202" aria-label="Enlarge: Table 1. Per-category quantitative results on DIOR-R"><img src="./assets/fig/quan1.png?v=20261202" width="2520" height="690" alt="Table 1. Per-category quantitative results on DIOR-R" loading="lazy" decoding="async"></a>
         </div>
         <figcaption class="result-caption">
           <span class="caption-label">Table 1.</span> Results of each category on DIOR-R for
@@ -216,7 +216,7 @@ Weakly supervised oriented object detection (WS-OOD) aims to reduce the annotati
       </figure>
       <figure>
         <div class="table-scroll" tabindex="0" role="region" aria-label="Table 2">
-          <a class="figure-zoom" data-figure-zoom href="./quan2.png?v=20261202" aria-label="Enlarge: Table 2. Per-category quantitative results on DOTA-v1.0"><img src="./quan2.png?v=20261202" width="2520" height="680" alt="Table 2. Per-category quantitative results on DOTA-v1.0" loading="lazy" decoding="async"></a>
+          <a class="figure-zoom" data-figure-zoom href="./assets/fig/quan2.png?v=20261202" aria-label="Enlarge: Table 2. Per-category quantitative results on DOTA-v1.0"><img src="./assets/fig/quan2.png?v=20261202" width="2520" height="680" alt="Table 2. Per-category quantitative results on DOTA-v1.0" loading="lazy" decoding="async"></a>
         </div>
         <figcaption class="result-caption">
           <span class="caption-label">Table 2.</span> Results of each category on DOTA-v1.0
@@ -227,7 +227,7 @@ Weakly supervised oriented object detection (WS-OOD) aims to reduce the annotati
       </figure>
       <figure>
         <div class="table-scroll" tabindex="0" role="region" aria-label="Table 3">
-          <a class="figure-zoom" data-figure-zoom href="./quan3.png?v=20261202" aria-label="Enlarge: Table 3. Orientation-aware results on DIOR-R"><img src="./quan3.png?v=20261202" width="2520" height="725" alt="Table 3. Orientation-aware results on DIOR-R" loading="lazy" decoding="async"></a>
+          <a class="figure-zoom" data-figure-zoom href="./assets/fig/quan3.png?v=20261202" aria-label="Enlarge: Table 3. Orientation-aware results on DIOR-R"><img src="./assets/fig/quan3.png?v=20261202" width="2520" height="725" alt="Table 3. Orientation-aware results on DIOR-R" loading="lazy" decoding="async"></a>
         </div>
         <figcaption class="result-caption">
           <span class="caption-label">Table 3.</span> Orientation-aware results on DIOR-R for
@@ -238,7 +238,7 @@ Weakly supervised oriented object detection (WS-OOD) aims to reduce the annotati
       </figure>
       <figure>
         <div class="table-scroll" tabindex="0" role="region" aria-label="Table 4">
-          <a class="figure-zoom" data-figure-zoom href="./quan4.png?v=20261202" aria-label="Enlarge: Table 4. Orientation-aware results on DOTA-v1.0"><img src="./quan4.png?v=20261202" width="2520" height="810" alt="Table 4. Orientation-aware results on DOTA-v1.0" loading="lazy" decoding="async"></a>
+          <a class="figure-zoom" data-figure-zoom href="./assets/fig/quan4.png?v=20261202" aria-label="Enlarge: Table 4. Orientation-aware results on DOTA-v1.0"><img src="./assets/fig/quan4.png?v=20261202" width="2520" height="810" alt="Table 4. Orientation-aware results on DOTA-v1.0" loading="lazy" decoding="async"></a>
         </div>
         <figcaption class="result-caption">
           <span class="caption-label">Table 4.</span> Orientation-aware results on DOTA-v1.0
@@ -255,7 +255,7 @@ Weakly supervised oriented object detection (WS-OOD) aims to reduce the annotati
   <div class="container is-widescreen">
     <h2 id="qualitative-results-title" class="title is-3 has-text-centered">Qualitative Results</h2>
     <figure class="qualitative-figure">
-      <a class="figure-zoom" data-figure-zoom href="./qual.png" aria-label="Enlarge: Qualitative comparison of oriented object detection results"><img src="./qual.png" width="2126" height="850" alt="Qualitative comparison of oriented object detection results" loading="lazy" decoding="async"></a>
+      <a class="figure-zoom" data-figure-zoom href="./assets/fig/qual.png" aria-label="Enlarge: Qualitative comparison of oriented object detection results"><img src="./assets/fig/qual.png" width="2126" height="850" alt="Qualitative comparison of oriented object detection results" loading="lazy" decoding="async"></a>
       <figcaption class="result-caption">
         Visual comparison on DIOR-R and DOTA-v1.0. The top and bottom rows show results
         on DIOR-R and DOTA-v1.0, respectively.

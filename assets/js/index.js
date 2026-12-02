@@ -171,7 +171,7 @@ function setupRBoxDemo() {
   var cases = {
     airplane: {
       label: 'airplane',
-      image: './airplane_GT_crop.jpg',
+      image: './assets/img/airplane_GT_crop.jpg',
       centerX: 236,
       centerY: 217,
       referenceWidth: 272,
@@ -184,7 +184,7 @@ function setupRBoxDemo() {
     },
     harbor: {
       label: 'harbor',
-      image: './harbor_GT.png',
+      image: './assets/img/harbor_GT.png',
       centerX: 235.5,
       centerY: 216.5,
       referenceWidth: 85,
