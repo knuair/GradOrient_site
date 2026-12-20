@@ -321,7 +321,7 @@ function setupRBoxDemo() {
       button.classList.toggle('is-active', isActive);
       button.setAttribute('aria-pressed', String(isActive));
     });
-    render(0);
+    render(Number(slider.defaultValue));
   }
 
   slider.addEventListener('input', function() {

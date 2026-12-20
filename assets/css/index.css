@@ -111,27 +111,6 @@ a:hover {
   margin-top: 1.5rem;
 }
 
-.abstract-section > .container {
-  max-width: 780px;
-  padding-top: 1rem;
-  border-top: 0;
-}
-
-.abstract-section .columns {
-  margin: 0;
-}
-
-.abstract-section .column {
-  width: 100%;
-  padding: 0;
-}
-
-.abstract-section .content {
-  color: #4b484f;
-  font-size: 1.02rem;
-  line-height: 1.85;
-}
-
 .link-block a,
 .link-block .is-disabled {
     margin-top: 5px;
@@ -785,15 +764,6 @@ body.figure-viewer-open { overflow: hidden; }
 
   .section .title {
     font-size: 1.5rem;
-  }
-
-  .abstract-section > .container {
-    padding-top: 0.75rem;
-  }
-
-  .abstract-section .content {
-    font-size: 0.98rem;
-    line-height: 1.8;
   }
 
   .quantitative-grid {
